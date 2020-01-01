@@ -3,11 +3,13 @@
 ## DGraph class
 
 our class represents a directed graph who is made of nodes and edges
+
 every edge has a source node and a destination node, which means this edge creates a path from source to destination
 (the opposite path may not exist)
+
 every edge has a weight filed that represents the "cost" of using this edge during a path, 
 we would like to think about this cost as the time it takes to get from source node to destination node.
-that is why nonsensitive weight is not possible.
+that is why non positive weight is not possible.
 
 DGraph object:
 * int id- represents the next available id for a node to be added.
