@@ -77,7 +77,7 @@ Graph_Algo implements graph_algorithms interface
 
 * copy- return a deep copy of this object's graph by saving the graph to a file and initiate it from the file 
 
-* isConnected- Checks whether this graph is connected or not a connected graph means there is a valid path from EVREY node to each other node in this graph returns true if and only if (iff) the graph is connected
+* isConnected- Checks whether this graph is connected or not. A connected graph means there is a valid path from EVREY node to each other node in this graph, returns true if and only if (iff) the graph is connected. if there is less than 2 nodes returns true)
 
 * shortPathGraph(int src)- Initiate all the vertices's weight to their distance from src node and all the vertices info to a string represents their path from src. based on Dijkstra's algorithm.
 
@@ -85,7 +85,7 @@ Graph_Algo implements graph_algorithms interface
 
 * shortestPath(int src, int dest)- Calculate the shortest path starting from src and ending with dest
 
-* TSP(List<Integer> targets)- computes a relatively short path which visit each node in the targets List- using a greedy algorithm
+* TSP(List<Integer> targets)- computes a relatively short path which visit each node in the targets List- using a greedy algorithm.
 
 ## GUI:
 we used StdDraw class that Princeton University created.
