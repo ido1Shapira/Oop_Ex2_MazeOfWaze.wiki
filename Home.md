@@ -66,7 +66,7 @@ Graph_Algo object:
 *	HashMap<Integer,HashSet<Integer>> NeighborsToVertex- represents the connection between a vertex and his "dads"- (all the vertices that start an edge that ends with the main vertex)
 
 Graph_Algo implements graph_algorithms interface
-
+* Integer.MAX_VALUE = infinity.
 ### main methods 
 
 * init (graph g)- initiate the graph given into our object, and defines the 2 additional hashMaps  
